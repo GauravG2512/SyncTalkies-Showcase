@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Launch%20SyncTalkies-FFFFFF?style=for-the-badge&logoColor=black" alt="Launch SyncTalkies" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.2.0.apk">
   <img src="https://img.shields.io/badge/Download%20Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK" />
 </a>
 
@@ -201,13 +201,13 @@ from your Android device with the native SyncTalkies app.
 
 <br/>
 
-<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
-  <img src="https://img.shields.io/badge/Download%20SyncTalkies%20v1.0.0%20(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download SyncTalkies v1.0.0 APK" />
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.2.0.apk">
+  <img src="https://img.shields.io/badge/Download%20SyncTalkies%20v1.2.0%20(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download SyncTalkies v1.2.0 APK" />
 </a>
 
 <br/><br/>
 
-<sub>Direct download from <a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/tag/v1.0.0">Release v1.0.0</a> (<code>SyncTalkies-v1.0.0.apk</code>). Enable <i>Install unknown apps</i> on Android if prompted.</sub>
+<sub>Direct download from <a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/tag/v1.2.0">Release v1.2.0</a> (<code>SyncTalkies-v1.2.0.apk</code>). Enable <i>Install unknown apps</i> on Android if prompted.</sub>
 
 </div>
 
@@ -392,7 +392,7 @@ flowchart TD
   <img src="https://img.shields.io/badge/Enter%20the%20Cinema-FFFFFF?style=for-the-badge&logoColor=black" alt="Enter the Cinema" />
 </a>
 &nbsp;&nbsp;
-<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.2.0.apk">
   <img src="https://img.shields.io/badge/Download%20Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK" />
 </a>
 
