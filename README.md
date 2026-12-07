@@ -11,6 +11,10 @@
 <a href="https://sync-talkies.vercel.app">
   <img src="https://img.shields.io/badge/Launch%20SyncTalkies-FFFFFF?style=for-the-badge&logoColor=black" alt="Launch SyncTalkies" />
 </a>
+&nbsp;&nbsp;
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
+  <img src="https://img.shields.io/badge/Download%20Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK" />
+</a>
 
 <br/><br/>
 
@@ -29,6 +33,8 @@
 <a href="#the-experience"><b>Experience</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#the-watch-party"><b>Watch Party</b></a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#android-app"><b>Android App</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 <a href="#system-architecture"><b>Architecture</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -176,7 +182,42 @@ A synchronized theatre where streaming and conversation live side by side.
 
 <br/>
 
-<h2 align="center">System Architecture</h2>
+<h2 align="center" id="android-app">SyncTalkies for Android</h2>
+
+<p align="center"><i>Your private cinema, now in your pocket.</i></p>
+
+<p align="center">
+Stream solo, browse trending films and series, or jump straight into a synchronized watch party<br/>
+from your Android device with the native SyncTalkies app.
+</p>
+
+<br/>
+
+<div align="center">
+
+| Solo Home & Trending | Discover & Filter |
+| :---: | :---: |
+| <img src="public/images/android_solo.jpg" width="260" alt="SyncTalkies Android Solo screen" /> | <img src="public/images/android_discover.jpg" width="260" alt="SyncTalkies Android Discover screen" /> |
+
+<br/>
+
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
+  <img src="https://img.shields.io/badge/Download%20SyncTalkies%20v1.0.0%20(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download SyncTalkies v1.0.0 APK" />
+</a>
+
+<br/><br/>
+
+<sub>Direct download from <a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/tag/v1.0.0">Release v1.0.0</a> (<code>SyncTalkies-v1.0.0.apk</code>). Enable <i>Install unknown apps</i> on Android if prompted.</sub>
+
+</div>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Star%20Light%20Line.gif" width="100%" />
+
+<br/>
+
+<h2 align="center" id="system-architecture">System Architecture</h2>
 
 <p align="center"><i>How a single play button reaches every screen in the room.</i></p>
 
@@ -349,6 +390,10 @@ flowchart TD
 
 <a href="https://sync-talkies.vercel.app">
   <img src="https://img.shields.io/badge/Enter%20the%20Cinema-FFFFFF?style=for-the-badge&logoColor=black" alt="Enter the Cinema" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/GauravG2512/SyncTalkies-Showcase/releases/latest/download/SyncTalkies-v1.0.0.apk">
+  <img src="https://img.shields.io/badge/Download%20Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK" />
 </a>
 
 <br/><br/>
